@@ -1,0 +1,15 @@
+{
+  "paste_delay_ms": 80,
+  "restore_clipboard": true,
+  "hotkeys": {
+    "NUMPAD1": "上路小心，可能有人来抓。",
+    "NUMPAD2": "我马上到，等我一下。",
+    "NUMPAD3": "打野在附近，先别开。",
+    "NUMPAD4": "可以打龙。",
+    "NUMPAD5": "先发育，别急。",
+    "NUMPAD6": "我没技能，等冷却。",
+    "NUMPAD7": "推线后回家。",
+    "NUMPAD8": "集合中路。",
+    "NUMPAD9": "漂亮！"
+  }
+}
